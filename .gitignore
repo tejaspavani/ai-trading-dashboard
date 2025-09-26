@@ -1,0 +1,22 @@
+.streamlit/secrets.toml
+.streamlit/secrets.toml
+.streamlit/secrets.toml
+.streamlit/
+access_token.json
+*.joblib
+*.pkl
+.env
+config.json
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

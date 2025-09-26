@@ -1,0 +1,68 @@
+Using pip 25.1.1 from /Users/tejaspavani/anaconda3/envs/trading_app/lib/python3.10/site-packages/pip (python 3.10)
+Collecting pandas_ta
+  Downloading pandas_ta-0.3.14b.tar.gz (115 kB)
+  Preparing metadata (setup.py): started
+  Running command python setup.py egg_info
+  /Users/tejaspavani/anaconda3/envs/trading_app/lib/python3.10/site-packages/setuptools/dist.py:332: InformationOnly: Normalizing '0.3.14b' to '0.3.14b0'
+    self.metadata.version = self._normalize_version(self.metadata.version)
+  /Users/tejaspavani/anaconda3/envs/trading_app/lib/python3.10/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+
+          License :: OSI Approved :: MIT License
+
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+
+  !!
+    self._finalize_license_expression()
+  Preparing metadata (setup.py): finished with status 'done'
+Requirement already satisfied: pandas in /Users/tejaspavani/anaconda3/envs/trading_app/lib/python3.10/site-packages (from pandas_ta) (2.3.1)
+Requirement already satisfied: numpy>=1.22.4 in /Users/tejaspavani/anaconda3/envs/trading_app/lib/python3.10/site-packages (from pandas->pandas_ta) (1.23.5)
+Requirement already satisfied: python-dateutil>=2.8.2 in /Users/tejaspavani/anaconda3/envs/trading_app/lib/python3.10/site-packages (from pandas->pandas_ta) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in /Users/tejaspavani/anaconda3/envs/trading_app/lib/python3.10/site-packages (from pandas->pandas_ta) (2025.2)
+Requirement already satisfied: tzdata>=2022.7 in /Users/tejaspavani/anaconda3/envs/trading_app/lib/python3.10/site-packages (from pandas->pandas_ta) (2025.2)
+Requirement already satisfied: six>=1.5 in /Users/tejaspavani/anaconda3/envs/trading_app/lib/python3.10/site-packages (from python-dateutil>=2.8.2->pandas->pandas_ta) (1.17.0)
+Building wheels for collected packages: pandas_ta
+  DEPRECATION: Building 'pandas_ta' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'pandas_ta'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+  Building wheel for pandas_ta (setup.py): started
+  Running command python setup.py bdist_wheel
+  /Users/tejaspavani/anaconda3/envs/trading_app/lib/python3.10/site-packages/setuptools/dist.py:332: InformationOnly: Normalizing '0.3.14b' to '0.3.14b0'
+    self.metadata.version = self._normalize_version(self.metadata.version)
+  /Users/tejaspavani/anaconda3/envs/trading_app/lib/python3.10/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+
+          License :: OSI Approved :: MIT License
+
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+
+  !!
+    self._finalize_license_expression()
+  /Users/tejaspavani/anaconda3/envs/trading_app/lib/python3.10/site-packages/setuptools/_distutils/cmd.py:90: SetuptoolsDeprecationWarning: setup.py install is deprecated.
+  !!
+
+          ********************************************************************************
+          Please avoid running ``setup.py`` directly.
+          Instead, use pypa/build, pypa/installer or other
+          standards-based tools.
+
+          By 2025-Oct-31, you need to update your project and remove deprecated calls
+          or your builds will no longer be supported.
+
+          See https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html for details.
+          ********************************************************************************
+
+  !!
+    self.initialize_options()
+  Building wheel for pandas_ta (setup.py): finished with status 'done'
+  Created wheel for pandas_ta: filename=pandas_ta-0.3.14b0-py3-none-any.whl size=218984 sha256=3417d6fccf0b76ec66873fcd63a02cb8910b502a7685997e3460655ef44effcc
+  Stored in directory: /private/var/folders/bl/rw3vqggx761b6gprc1lj3qjr0000gp/T/pip-ephem-wheel-cache-5nri79bt/wheels/69/00/ac/f7fa862c34b0e2ef320175100c233377b4c558944f12474cf0
+Successfully built pandas_ta
+Installing collected packages: pandas_ta
+Successfully installed pandas_ta-0.3.14b0
